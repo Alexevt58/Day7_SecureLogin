@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Login",
+  "Type": "App",
+  "Id": "s_AHZrbG0EKuuRyJOGiSnw",
+  "Reference": "EMECexZk5US1ueMZdoAVVg/s_AHZrbG0EKuuRyJOGiSnw",
+  "Created": "2026-12-19T21:20:22.4264728Z",
+  "Updated": "2026-12-19T21:20:22.4264728Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Login",
+  "Type": "Screen",
+  "Id": "WiWEqMoUBEeLL5MMtITSig",
+  "Reference": "EMECexZk5US1ueMZdoAVVg/WiWEqMoUBEeLL5MMtITSig",
+  "ParentRef": "EMECexZk5US1ueMZdoAVVg/kHSy-uI4kEihEwP8MmEnfw",
+  "Created": "2026-12-19T21:20:22.6987004Z",
+  "Updated": "2026-12-19T21:20:22.6987004Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
